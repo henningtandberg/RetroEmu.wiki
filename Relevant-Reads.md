@@ -8,6 +8,26 @@ https://izik1.github.io/gbops/
 
 https://rylev.github.io/DMG-01/public/book/introduction.html
 
+Emulator
+- https://rylev.github.io/DMG-01/public/book/introduction.html
+
+PPU Pixel FIFO:
+https://hacktix.github.io/GBEDG/ppu/#the-pixel-fifo
+
 Custom Boot Screen:
 https://catskull.net/gameboy-boot-screen-logo.html
 https://stackoverflow.com/questions/21119904/how-to-decode-the-nintendo-logo-from-gameboy
+
+Monogame:
+- https://monogame.net/
+Monogame DI:
+- https://gist.github.com/aethercowboy/163c52da5c277620e257cfe980e73b8e
+
+Kommunikasjon mellom GUI og Applikasjon med Domain Events:
+- https://udidahan.com/2009/06/14/domain-events-salvation/
+
+Test ROMs
+- https://github.com/mattcurrie/mealybug-tearoom-tests/tree/master
+
+GitHub Actions og Discord:
+- https://github.com/marketplace/actions/actions-for-discord
