@@ -11,6 +11,9 @@ https://rylev.github.io/DMG-01/public/book/introduction.html
 Emulator
 - https://rylev.github.io/DMG-01/public/book/introduction.html
 
+GameBoy Hardware
+- https://www.copetti.org/writings/consoles/game-boy/
+
 PPU Pixel FIFO:
 https://hacktix.github.io/GBEDG/ppu/#the-pixel-fifo
 
