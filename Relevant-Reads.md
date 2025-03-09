@@ -31,6 +31,7 @@ Kommunikasjon mellom GUI og Applikasjon med Domain Events:
 
 Test ROMs
 - https://github.com/mattcurrie/mealybug-tearoom-tests/tree/master
+- https://github.com/mattcurrie/cgb-acid-hell
 
 GitHub Actions og Discord:
 - https://github.com/marketplace/actions/actions-for-discord
