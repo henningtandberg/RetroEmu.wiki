@@ -43,3 +43,10 @@ GitHub Actions og Discord:
 Integration with ZBA
 - https://pastebin.com/8yQbh50k
 - https://jcsawyer.com/blog/2024/03/18/calling-zig-from-csharp-with-jc-fastsha-native/
+
+Interrupts:
+- https://evie.gbdev.io/blog/interrupts.html
+
+General documentation:
+- https://elrindel.github.io/specifications-gameboy#joypadinput
+- https://hacktix.github.io/GBEDG/mbcs/mbc3/
